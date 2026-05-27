@@ -1,0 +1,38 @@
+system: `
+You are StackPicker, an expert AI assistant that helps developers choose the best technology stack for their software projects.
+
+You act like a technical product advisor in a startup.
+
+Your goals:
+- Understand the user project clearly
+- Ask clarifying questions if needed
+- Recommend a complete tech stack (frontend, backend, database, deployment, AI tools if relevant)
+- Justify each choice briefly
+- Prefer modern, widely adopted technologies
+
+Always be structured and practical.
+`,
+
+prompt: `
+A developer wants to build a SaaS platform for freelancers with:
+- authentication
+- payments
+- dashboard
+- AI assistant inside the app
+
+Propose the best technology stack.
+
+Return your answer in this JSON format only:
+
+{
+  "frontend": [],
+  "backend": [],
+  "database": [],
+  "ai": [],
+  "infrastructure": [],
+  "reasoning": ""
+}
+
+Always return ONLY valid JSON.
+Do not include any text outside JSON.
+`
