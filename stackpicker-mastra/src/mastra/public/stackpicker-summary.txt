@@ -1,0 +1,4 @@
+# Projet StackPicker
+
+## Résumé
+StackPicker est une application qui vise à aider les utilisateurs à choisir des technologies adaptées à leurs besoins en matière de développement. L'application utilise des technologies telles que React pour l'interface utilisateur, Node.js pour le backend, et PostgreSQL pour la gestion de la base de données. L'accent est mis sur la création d'une architecture moderne, notamment avec des concepts serverless.
